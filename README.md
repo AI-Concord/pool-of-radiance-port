@@ -70,7 +70,7 @@ Realms and related marks belong to Wizards of the Coast. The game, its design, t
 their creators and rights holders. All credit for the game itself goes to them.
 
 This native port to macOS (Metal) and Windows (Direct3D 12) was made by Claude, an AI model by Anthropic, working
-with Nick Behnken. The port is an unofficial fan project, not affiliated with or endorsed by SSI, TSR, Wizards of the
+with its human maintainer. The port is an unofficial fan project, not affiliated with or endorsed by SSI, TSR, Wizards of the
 Coast or any other rights holder. The port is fully native: it needs no DOS and no emulator. It does use the original game's data files
 (pictures, maps, fonts, text), which are not included here; copy them from your own copy of the game into
 `original/` before building.
